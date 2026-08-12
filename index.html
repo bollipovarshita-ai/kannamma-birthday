@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For Kannamma ❤️</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: Georgia, "Times New Roman", serif;
+            background: linear-gradient(135deg, #12001f, #2b063d, #5c174f);
+            color: white;
+            overflow-x: hidden;
+        }
+
+
+        /* ---------------- STARS ---------------- */
+
+        .star {
+            position: fixed;
+            color: white;
+            font-size: 15px;
+            animation: twinkle 2s infinite alternate;
+            z-index: 0;
+        }
+
+        .star1 { top: 10%; left: 15%; }
+        .star2 { top: 20%; right: 20%; }
+        .star3 { bottom: 20%; left: 10%; }
+        .star4 { bottom: 15%; right: 15%; }
+        .star5 { top: 40%; left: 5%; }
+        .star6 { top: 60%; right: 7%; }
+
+
+        /* ---------------- COMMON ---------------- */
+
+        button {
+            padding: 15px 35px;
+            border: none;
+            border-radius: 30px;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+            background: white;
+            color: #5c174f;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 25px rgba(255, 255, 255, 0.5);
+        }
+
+
+        /* ---------------- FIRST SCREEN ---------------- */
+
+        .container {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+            position: relative;
+            z-index: 2;
+            animation: fadeIn 2s ease;
+        }
+
+        .heart {
+            font-size: 70px;
+            animation: heartbeat 1.5s infinite;
+            margin-bottom: 20px;
+        }
+
+        .container h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .container p {
+            font-size: 20px;
+            color: #f5d9ed;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+
+        /* ---------------- SECOND SCREEN ---------------- */
+
+        .surprise {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+            position: relative;
+            z-index: 2;
+            animation: fadeIn 1.5s ease;
+        }
+
+        .memory-icon {
+            font-size: 70px;
+            margin-bottom: 20px;
+        }
+
+        .surprise h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .surprise p {
+            font-size: 19px;
+            line-height: 1.7;
+            color: #f5d9ed;
+            margin-bottom: 30px;
+        }
+
+
+        /* ---------------- MEMORY SECTION ---------------- */
+
+        .memory-section {
+            min-height: 100vh;
+            padding: 60px 20px;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+            animation: fadeIn 1.5s ease;
+        }
+
+        .memory-section h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .memory-subtitle {
+            color: #f5d9ed;
+            font-size: 18px;
+            margin-bottom: 40px;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .memory-card {
+            width: 280px;
+            background: rgba(255, 255, 255, 0.10);
+            padding: 15px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            transition: 0.4s;
+            animation: cardAppear 1s ease;
+        }
+
+        .memory-card:hover {
+            transform: translateY(-10px) rotate(1deg);
+        }
+
+        .memory-card img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 15px;
+            display: block;
+        }
+
+        .memory-card h2 {
+            font-size: 20px;
+            margin-top: 15px;
+        }
+
+        .memory-card p {
+            color: #f5d9ed;
+            margin-top: 8px;
+            line-height: 1.5;
+        }
+
+
+        /* ---------------- FRIENDSHIP SECTION ---------------- */
+
+        .friendship-section {
+            min-height: 100vh;
+            padding: 80px 20px;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+            animation: fadeIn 1.5s ease;
+        }
+
+        .friendship-section h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .friendship-intro {
+            max-width: 700px;
+            margin: 0 auto 50px;
+            color: #f5d9ed;
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        .friendship-cards {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .friendship-card {
+            background: rgba(255, 255, 255, 0.10);
+            padding: 30px;
+            border-radius: 25px;
+            backdrop-filter: blur(10px);
+            transition: 0.4s;
+        }
+
+        .friendship-card:hover {
+            transform: translateY(-8px);
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        .friendship-card .icon {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .friendship-card h2 {
+            font-size: 23px;
+            margin-bottom: 15px;
+        }
+
+        .friendship-card p {
+            color: #f5d9ed;
+            line-height: 1.7;
+            font-size: 16px;
+        }
+
+        .final-line {
+            max-width: 750px;
+            margin: 55px auto 35px;
+            font-size: 20px;
+            line-height: 1.8;
+            font-style: italic;
+        }
+
+
+        /* ---------------- LETTER SCREEN ---------------- */
+
+        .letter-section {
+            min-height: 100vh;
+            padding: 70px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            z-index: 5;
+            animation: fadeIn 1.5s ease;
+        }
+
+        .envelope {
+            font-size: 90px;
+            margin-bottom: 20px;
+            animation: float 2s infinite ease-in-out;
+        }
+
+        .letter-section h1 {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .letter-subtitle {
+            color: #f5d9ed;
+            font-size: 18px;
+            margin-bottom: 35px;
+        }
+
+
+        /* LETTER */
+
+        .letter {
+            max-width: 800px;
+            background: #fffaf5;
+            color: #3b1935;
+            padding: 45px;
+            border-radius: 8px;
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.4);
+            text-align: left;
+            line-height: 1.9;
+            font-size: 17px;
+            animation: letterOpen 1.5s ease;
+        }
+
+        .letter h2 {
+            text-align: center;
+            color: #7b285f;
+            margin-bottom: 30px;
+            font-size: 30px;
+        }
+
+        .letter p {
+            margin-bottom: 20px;
+        }
+
+        .letter .highlight {
+            text-align: center;
+            font-weight: bold;
+            font-size: 20px;
+            color: #7b285f;
+            margin: 30px 0;
+        }
+
+        .signature {
+            text-align: right;
+            margin-top: 30px;
+            font-style: italic;
+            font-size: 18px;
+        }
+
+
+        /* ---------------- HEARTS ---------------- */
+
+        .falling-heart {
+            position: fixed;
+            top: -50px;
+            font-size: 25px;
+            animation: fall linear forwards;
+            z-index: 20;
+            pointer-events: none;
+        }
+
+
+        /* ---------------- ANIMATIONS ---------------- */
+
+        @keyframes heartbeat {
+
+            0%, 100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.2);
+            }
+        }
+
+        @keyframes fadeIn {
+
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes twinkle {
+
+            from {
+                opacity: 0.2;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes cardAppear {
+
+            from {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        @keyframes float {
+
+            0%, 100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+
+        @keyframes letterOpen {
+
+            from {
+                opacity: 0;
+                transform: scale(0.7) translateY(50px);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1) translateY(0);
+            }
+        }
+
+        @keyframes fall {
+
+            0% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 1;
+            }
+
+            100% {
+                transform: translateY(110vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+
+        /* ---------------- MOBILE ---------------- */
+
+        @media (max-width: 700px) {
+
+            .container h1,
+            .surprise h1,
+            .memory-section h1,
+            .friendship-section h1 {
+                font-size: 32px;
+            }
+
+            .friendship-cards {
+                grid-template-columns: 1fr;
+            }
+
+            .memory-card {
+                width: 90%;
+                max-width: 320px;
+            }
+
+            .memory-card img {
+                height: 300px;
+            }
+
+            .letter {
+                padding: 25px;
+                font-size: 16px;
+            }
+
+            .letter h2 {
+                font-size: 25px;
+            }
+
+            .letter-section h1 {
+                font-size: 32px;
+            }
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- STARS -->
+
+    <div class="star star1">✦</div>
+    <div class="star star2">✦</div>
+    <div class="star star3">✦</div>
+    <div class="star star4">✦</div>
+    <div class="star star5">✦</div>
+    <div class="star star6">✦</div>
+
+
+    <!-- FIRST SCREEN -->
+
+    <div class="container">
+
+        <div class="heart">
+            ❤️
+        </div>
+
+        <h1>
+            Hey Kannamma...
+        </h1>
+
+        <p>
+            Before you continue,<br>
+            I made something special just for you. ✨
+        </p>
+
+        <button onclick="startSurprise()">
+            START ❤️
+        </button>
+
+    </div>
+
+
+    <script>
+
+
+        /* ---------------- START ---------------- */
+
+        function startSurprise() {
+
+            document.querySelector(".container").style.display = "none";
+
+            const surprise = document.createElement("div");
+
+            surprise.className = "surprise";
+
+            surprise.innerHTML = `
+
+                <div class="memory-icon">
+                    📸
+                </div>
+
+                <h1>
+                    Let's go back...
+                </h1>
+
+                <p>
+                    Before we celebrate your birthday,<br>
+                    let's take a little trip through our memories. ❤️
+                </p>
+
+                <button onclick="showMemory()">
+                    OUR MEMORIES ✨
+                </button>
+
+            `;
+
+            document.body.appendChild(surprise);
+        }
+
+
+        /* ---------------- MEMORIES ---------------- */
+
+        function showMemory() {
+
+            document.querySelector(".surprise").style.display = "none";
+
+            const memories = document.createElement("div");
+
+            memories.className = "memory-section";
+
+            memories.innerHTML = `
+
+                <h1>
+                    Our Little Memories 📸
+                </h1>
+
+                <p class="memory-subtitle">
+                    Some moments are too precious to forget. ❤️
+                </p>
+
+                <div class="gallery">
+
+
+                    <div class="memory-card">
+
+                        <img src="images/photo1.jpeg">
+
+                        <h2>
+                            The Beginning ❤️
+                        </h2>
+
+                        <p>
+                            One of those moments I'll always remember.
+                        </p>
+
+                    </div>
+
+
+                    <div class="memory-card">
+
+                        <img src="images/photo2.jpeg">
+
+                        <h2>
+                            This Moment 🥹
+                        </h2>
+
+                        <p>
+                            Somehow this became one of my favourite memories.
+                        </p>
+
+                    </div>
+
+
+                    <div class="memory-card">
+
+                        <img src="images/photo3.jpeg">
+
+                        <h2>
+                            Us 😂❤️
+                        </h2>
+
+                        <p>
+                            Normal people have normal memories.
+                            We have this. 😂
+                        </p>
+
+                    </div>
+
+
+                    <div class="memory-card">
+
+                        <img src="images/photo4.jpeg">
+
+                        <h2>
+                            Forever Favourite ❤️
+                        </h2>
+
+                        <p>
+                            A small moment, but a big memory.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <br><br>
+
+                <button onclick="showFriendship()">
+                    THERE'S MORE ❤️
+                </button>
+
+            `;
+
+            document.body.appendChild(memories);
+        }
+
+
+        /* ---------------- FRIENDSHIP ---------------- */
+
+        function showFriendship() {
+
+            document.querySelector(".memory-section").style.display = "none";
+
+            const friendship = document.createElement("div");
+
+            friendship.className = "friendship-section";
+
+            friendship.innerHTML = `
+
+                <h1>
+                    Things Only We Understand 😂❤️
+                </h1>
+
+                <p class="friendship-intro">
+
+                    Maybe our friendship isn't made of one huge unforgettable moment.
+                    Maybe it's made of all these little things that somehow became
+                    our favourite memories.
+
+                </p>
+
+
+                <div class="friendship-cards">
+
+
+                    <div class="friendship-card">
+
+                        <div class="icon">
+                            😂
+                        </div>
+
+                        <h2>
+                            Our Weird Little Thing
+                        </h2>
+
+                        <p>
+                            We literally laugh without any reason.
+                            Sometimes I don't even know what we're laughing about,
+                            but somehow, those random laughs become my favourite moments.
+                        </p>
+
+                    </div>
+
+
+                    <div class="friendship-card">
+
+                        <div class="icon">
+                            📞
+                        </div>
+
+                        <h2>
+                            The Calls I Love
+                        </h2>
+
+                        <p>
+                            One thing I really love is how you take your time to
+                            call me and talk to me. Even the most ordinary
+                            conversations somehow become special when they're with you.
+                        </p>
+
+                    </div>
+
+
+                    <div class="friendship-card">
+
+                        <div class="icon">
+                            🤍
+                        </div>
+
+                        <h2>
+                            The Way You Care
+                        </h2>
+
+                        <p>
+                            You are one of the most caring and lovable people I've
+                            ever known. The way you care about the little things
+                            and the people you love is something I truly appreciate about you.
+                        </p>
+
+                    </div>
+
+
+                    <div class="friendship-card">
+
+                        <div class="icon">
+                            🫶
+                        </div>
+
+                        <h2>
+                            The Things We Share
+                        </h2>
+
+                        <p>
+                            I love that we can share things with each other without
+                            having to think twice. Whether it's something important,
+                            something silly, or just a random thought, it always feels
+                            easy to talk to you.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <p class="final-line">
+
+                    "Some people become special because of big moments.
+                    You became special because of all the little moments." ❤️
+
+                </p>
+
+
+                <button onclick="showFinalMessage()">
+                    ONE LAST THING 💌
+                </button>
+
+            `;
+
+            document.body.appendChild(friendship);
+        }
+
+
+        /* ---------------- FINAL LETTER ---------------- */
+
+        function showFinalMessage() {
+
+            document.querySelector(".friendship-section").style.display = "none";
+
+            const finalScreen = document.createElement("div");
+
+            finalScreen.className = "letter-section";
+
+            finalScreen.innerHTML = `
+
+                <div class="envelope">
+                    💌
+                </div>
+
+                <h1>
+                    Happy Birthday, Kannamma ❤️
+                </h1>
+
+                <p class="letter-subtitle">
+                    Open your little birthday letter... ✨
+                </p>
+
+
+                <div class="letter">
+
+                    <h2>
+                        Dear Kannamma, ❤️
+                    </h2>
+
+
+                    <p>
+                        I honestly don't know where to start,
+                        because there are so many little things I want to say to you.
+                    </p>
+
+
+                    <p>
+                        First of all, <strong>Happy Birthday, Kannamma.</strong> 🥹❤️
+                    </p>
+
+
+                    <p>
+                        Sometimes I wonder how someone can become such an important
+                        part of my life without even realizing it. And then I think
+                        about all our random conversations, our silly laughs,
+                        the things we share, and all those moments where we literally
+                        laugh without even having a reason.
+                    </p>
+
+
+                    <p>
+                        Those moments may look small to someone else,
+                        but <strong>they mean a lot to me.</strong>
+                    </p>
+
+
+                    <p>
+                        One thing I genuinely love about you is the way you care.
+                        You have such a caring and lovable heart, and sometimes even
+                        the smallest things you do make me feel really lucky
+                        to have you in my life.
+                    </p>
+
+
+                    <p>
+                        And I especially love when you take time to call me and talk
+                        to me. It doesn't matter whether we talk about something
+                        important, something completely random, or absolutely nothing
+                        at all. Somehow, <strong>talking to you always feels special.</strong> ❤️
+                    </p>
+
+
+                    <p>
+                        I also love how easily we can share things with each other.
+                        No matter how silly, serious, random, or personal something is,
+                        it always feels comfortable talking to you.
+                    </p>
+
+
+                    <p>
+                        Maybe that's what makes our friendship so special.
+                    </p>
+
+
+                    <p class="highlight">
+                        It's not one big moment.<br>
+                        It's all the little moments. ❤️
+                    </p>
+
+
+                    <p>
+                        The random laughs. 😂<br>
+                        The long calls. 📞<br>
+                        The things we share. 🤍<br>
+                        The care. 🫶🏻<br>
+                        The countless little memories that we probably don't even
+                        realize we're creating.
+                    </p>
+
+
+                    <p>
+                        And if I could wish one thing for you today, it would be this:
+                    </p>
+
+
+                    <p>
+                        I hope you always stay the same beautiful, caring and lovable
+                        person you are. I hope this year gives you reasons to smile more,
+                        moments to remember forever, and all the happiness you truly deserve.
+                    </p>
+
+
+                    <p>
+                        And I hope that years from now, we'll still be laughing at
+                        things that aren't even funny, talking for hours, sharing
+                        everything with each other, and wondering why we ever started
+                        laughing in the first place. 😂❤️
+                    </p>
+
+
+                    <p>
+                        Thank you for being <strong>you.</strong>
+                    </p>
+
+
+                    <p>
+                        Thank you for the calls.<br>
+                        Thank you for listening.<br>
+                        Thank you for caring.<br>
+                        Thank you for all the random moments that became memories.
+                    </p>
+
+
+                    <p>
+                        And most importantly...
+                    </p>
+
+
+                    <p class="highlight">
+                        Thank you for being a part of my life. ❤️
+                    </p>
+
+
+                    <p>
+                        And Kannamma, one more thing I want to say...
+                    </p>
+
+
+                    <p>
+                        If I've ever hurt you, upset you, ignored you,
+                        or made you feel bad in any way — intentionally or unintentionally —
+                        <strong>I'm genuinely sorry.</strong> ❤️
+                    </p>
+
+
+                    <p>
+                        Sometimes we don't realize that our words or actions can hurt
+                        the people who mean the most to us. If I've ever been that person
+                        to you, I hope you can forgive me.
+                    </p>
+
+
+                    <p>
+                        I never want a small misunderstanding or a bad moment to take
+                        away from everything beautiful we've shared.
+                    </p>
+
+
+                    <p class="highlight">
+                        Our friendship means too much to me for that. 🫶🏻
+                    </p>
+
+
+                    <p>
+                        So, on your birthday, along with wishing you all the happiness
+                        in the world, I also want to say:
+                    </p>
+
+
+                    <p class="highlight">
+                        I'm sorry for anything I've ever done that hurt you,
+                        and thank you for staying. ❤️
+                    </p>
+
+
+                    <p>
+                        No matter how much time passes, I hope you always remember
+                        that <strong>you are genuinely special to me.</strong>
+                    </p>
+
+
+                    <p>
+                        So today, don't just celebrate another birthday.
+                        Celebrate the beautiful person you have become. ✨
+                    </p>
+
+
+                    <p class="highlight">
+                        Happy Birthday once again, Kannamma. 🎂❤️
+                    </p>
+
+
+                    <p>
+                        I hope this little surprise makes you smile even for a moment.
+                    </p>
+
+
+                    <p class="highlight">
+                        Because honestly...<br>
+                        You deserve all the happiness in the world. 🫶🏻
+                    </p>
+
+
+                    <p class="signature">
+                        With lots of love,<br>
+                        Someone who is really lucky to call you a friend. ❤️
+                    </p>
+
+                </div>
+
+            `;
+
+            document.body.appendChild(finalScreen);
+
+            startHearts();
+        }
+
+
+        /* ---------------- FALLING HEARTS ---------------- */
+
+        function startHearts() {
+
+            setInterval(function () {
+
+                const heart = document.createElement("div");
+
+                heart.className = "falling-heart";
+
+                const hearts = ["❤️", "💖", "💕", "💗", "✨", "💜"];
+
+                heart.innerHTML =
+                    hearts[Math.floor(Math.random() * hearts.length)];
+
+                heart.style.left =
+                    Math.random() * 100 + "vw";
+
+                heart.style.animationDuration =
+                    (3 + Math.random() * 4) + "s";
+
+                heart.style.fontSize =
+                    (15 + Math.random() * 20) + "px";
+
+                document.body.appendChild(heart);
+
+                setTimeout(function () {
+                    heart.remove();
+                }, 7000);
+
+            }, 250);
+
+        }
+
+    </script>
+
+</body>
+
+</html>
